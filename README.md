@@ -1,4 +1,4 @@
 # tankdoktor.de
 
-Website tankdoktor.de (Abpumpservice bei Falschbetankung, IG-Trade24 Germany).
+Website tankdoktor.de (Vermittlung von Abpumpservice bei Falschbetankung; Betreiber Bukalemun Studios, Einsätze durch Partnerbetriebe).
 Statische Seite, veröffentlicht über GitHub Pages. Die Dateien in diesem Zweig sind das fertige Ergebnis. Quelltexte und Build-Skripte liegen im Zweig `quelle` des Repositorys falschtanknotdienst-de.
